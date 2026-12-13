@@ -89,7 +89,7 @@
 
 [Android APK](https://github.com/edtech300/TechTrack-Android/releases/download/v1.0/TechTrack.apk) · [Source ZIP](https://github.com/edtech300/TechTrack-Android/releases/download/v1.0/TechTrack-source.zip)
 
-The QR code points to the v1.0 APK release asset. The current GitHub APK is the earlier test-only build. The emulator results above apply to the rebuilt Gradle APK awaiting upload.
+The QR code points to the v1.0 APK release asset. The APK is a debug build for course evaluation.
 
 <img src="https://raw.githubusercontent.com/edtech300/TechTrack-Android/main/docs/APK-QR.png" alt="TechTrack APK download QR code" width="180">
 
