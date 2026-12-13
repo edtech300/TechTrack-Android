@@ -1,6 +1,6 @@
 # TechTrack | Android IT Equipment Tracker
 
-**Branden Edwards · Saint Leo University · Module 8 · Version 1.0 candidate**
+**Branden Edwards · Saint Leo University · Module 8 · Version 1.0**
 
 [GitHub README](https://github.com/edtech300/TechTrack-Android/blob/main/README.md) · [Project Wiki](https://github.com/edtech300/TechTrack-Android/wiki/TechTrack-Project-Outline)
 
@@ -60,8 +60,8 @@
 | 0.2 | Completed introductory Android exercises, installed Android Studio and reviewed storage needs. |
 | 0.3 | Revised the outline and created the Wiki changelog for Activity Submission 3. |
 | 0.4 | Built the Kotlin and Compose prototype. The API 37 emulator test covered the home screen, entry form and temporary list. |
-| 0.5 scope | Incorporated persistence, editing, deletion and address validation into the final candidate. This work was combined with 1.0. |
-| 1.0 candidate | Added location, status, search, a summary bar, save feedback and a light sensor hint. Prepared the APK, source package and report. |
+| 0.5 scope | Incorporated persistence, editing, deletion and address validation into version 1.0. This work was combined with 1.0. |
+| 1.0 | Added location, status, search, a summary bar, save feedback and a light sensor hint. Prepared the APK, source package and report. |
 
 ## VIII. Implementation and verification
 
@@ -75,7 +75,7 @@
 | Behaviors and event arguments | The field callback receives new text and updates the indexed field. onSensorChanged receives a SensorEvent and checks its lux value. |
 | Variables | devices holds saved records, query filters them, editor identifies the draft and removal tracks pending deletion. |
 
-**B. Verification.** Two JUnit tests passed across eleven address examples. The candidate compiled, and Android signature verification passed. The API 37 emulator result above applies to v0.4. Final device testing remains pending.
+**B. Verification.** Two JUnit tests passed across eleven address examples. The Gradle debug build installed on the API 37 emulator without the test-only flag. Save stayed disabled for a blank name and an invalid address. A record with address 192.0.2.1 changed from Active to Spare, and the active count dropped from one to zero. Search found the updated status. The record survived closing and reopening the app. Cancel preserved it, and confirming deletion restored the empty inventory. The low-light hint appeared. Audio playback was not independently verified.
 
 **C. Acceptance test.** Add two devices with the same name and different rooms. Check that a blank name and 256.0.0.1 prevent saving. Edit one room, restart and search for it. Confirm that the other record remains unchanged. Cancel a deletion, then confirm it and restart again. Check the count, status bar, sound settings and light hint.
 
@@ -89,7 +89,7 @@
 
 [Android APK](https://github.com/edtech300/TechTrack-Android/releases/download/v1.0/TechTrack.apk) · [Source ZIP](https://github.com/edtech300/TechTrack-Android/releases/download/v1.0/TechTrack-source.zip)
 
-The QR code points to the v1.0 APK release asset. The download links require publication of both assets under that tag.
+The QR code points to the v1.0 APK release asset. The current GitHub APK is the earlier test-only build. The emulator results above apply to the rebuilt Gradle APK awaiting upload.
 
 <img src="https://raw.githubusercontent.com/edtech300/TechTrack-Android/main/docs/APK-QR.png" alt="TechTrack APK download QR code" width="180">
 
